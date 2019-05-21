@@ -1,0 +1,7 @@
+1.[Home](https://github.com/IFSP-HTO/BancoFisica/wiki)
++ [Ambiente de desenvolvimento](https://github.com/IFSP-HTO/BancoFisica/wiki/Ambiente-de-desenvolvimento)
++ [Como colaborar](https://github.com/IFSP-HTO/BancoFisica/wiki/Como-colaborar)
++ [Principais pastas](https://github.com/IFSP-HTO/BancoFisica/wiki/Principais-pastas)
++ [Visualizando questões](https://github.com/IFSP-HTO/BancoFisica/wiki/Visualizando-questões)
++ [Nomes das questões](https://github.com/IFSP-HTO/BancoFisica/wiki/Nomes-das-questões)
++ [Acentos](https://github.com/IFSP-HTO/BancoFisica/wiki/Acentos)
