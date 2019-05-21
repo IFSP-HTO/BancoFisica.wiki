@@ -4,7 +4,7 @@ As principais pastas do projeto são as pastas destacadas:
 ├── **BancoDeQuestoes**
 ├── docs
 ├── **Moodle**
-├── R
+├── **R**
 ├── rmarkdown
 ├── templates
 └── **tests**
@@ -16,6 +16,10 @@ Nesta pasta está o código fonte das questões. É aqui que você vai adicionar
 ## Moodle
 
 Aqui está o arquivo que compila as questões para o formato do Moodle e também estão os arquivos em XML que podem ser utilizados em seu banco de questões.
+
+## R
+
+Aqui você encontra os dois arquivos que podem ser utilizados para visualizar as questões em PDF e HTML. Para maiores detalhes veja a respectiva página do wiki.
 
 ## tests
 
